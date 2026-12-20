@@ -20,9 +20,6 @@ public:
         else if(root->val > high){
             return rangeSumBST(root->left,low,high);
         }
-        else{
-            sum=root->val+rangeSumBST(root->left,low,high)+rangeSumBST(root->right,low,high);
-        }
-        return sum;
+        return sum=root->val+rangeSumBST(root->left,low,high)+rangeSumBST(root->right,low,high);
     }
 };
